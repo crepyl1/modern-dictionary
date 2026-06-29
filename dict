@@ -1,0 +1,21 @@
+import time
+
+print("Yeni Nesil Sözlüğü'ne hoşgeldiniz. Anlamını bilmediğiniz yeni nesil kelimelerin anlamlarını bu sözlükten öğrenebilirsiniz!")
+time.sleep(1)
+print("İşte kelimeler sözlüğü!")
+time.sleep(0.5)
+print("ROFL","VIBE","TREND","MATCH", "CREEPY","DAMN","LOL")
+yaz = input()
+dict = {
+        "ROFL": "bir şakaya karşılık cevap",
+        "VIBE": "bir kişinin veya ortamın verdiği his",
+        "TREND": "bir şeye (eşya,popüleritesi olan herhangi bir şey) eğilim,modern",
+        "MATCH": "eşleşme,uyum",
+        "CREEPY": "korkunç bir şey, korkunç",
+        "DAMN": "lanet etmek",
+        "LOL": "komik bir şeye verilen cevap",
+       }
+if yaz in dict.keys():
+    print(dict[yaz])
+else:
+    print("Girdiğiniz kelime bulunmamaktadır.")
